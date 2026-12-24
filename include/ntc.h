@@ -50,7 +50,7 @@ typedef struct
     float Vref;         /**< Reference voltage of the ADC */
     uint16_t Bvalue;    /**< B constant of the NTC thermistor */
     uint32_t R_fixed;   /**< Fixed resistor value in the voltage divider (ohms) */
-    uint16_t R25;       /**< Resistance of NTC at 25°C (ohms) */
+    uint32_t R25;       /**< Resistance of NTC at 25°C (ohms) */
 } Ntc_Conf_t;
 
 /**

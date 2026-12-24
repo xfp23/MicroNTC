@@ -29,7 +29,7 @@ Ntc_Sta_t Ntc_CalTempture(Ntc_Obj_t *obj, uint16_t adc, float *buffer)
 
     obj->R = (obj->conf.R_fixed * obj->Voltage) / (obj->conf.Vref - obj->Voltage);
 
-    *buffer = (1.0f / ((1.0f / 298.15f) + (1.0f / obj->conf.Bvalue) * logf(obj->R / obj->conf.R25))) - 273.15f;
+    *buffer = (float)(1.0f / ((1.0f / 298.15f) + (1.0f / obj->conf.Bvalue) * logf(obj->R / obj->conf.R25))) - 273.15f;
     return NTC_OK;
 }
 
